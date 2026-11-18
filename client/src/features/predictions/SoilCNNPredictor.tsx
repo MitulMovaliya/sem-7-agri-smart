@@ -218,7 +218,7 @@ export default function SoilCNNPredictor() {
       >
         <form onSubmit={handleSubmit}>
           {/* Farm Link (Optional) */}
-          {farms.length > 0 && (
+          {/* {farms.length > 0 && (
             <div style={{ marginBottom: "20px" }}>
               <label
                 style={{
@@ -250,7 +250,7 @@ export default function SoilCNNPredictor() {
                 ))}
               </select>
             </div>
-          )}
+          )} */}
 
           {/* Drag & Drop Zone */}
           <div
